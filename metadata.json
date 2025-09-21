@@ -1,0 +1,5 @@
+{
+  "name": "AI Resume Evaluation Portal",
+  "description": "An AI-powered tool for Innomatics Research Labs to automate resume screening. Upload a job description and resumes to receive a detailed evaluation including a relevance score, suitability verdict, and personalized feedback for each candidate.",
+  "requestFramePermissions": []
+}
